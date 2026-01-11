@@ -1,0 +1,52 @@
+ body  font-family: Arial, Helvetica, sans-serif;
+            background: #5bd4ef;
+            margin: 0;
+            padding: 0;
+.container {
+            max-width: 800px;
+            background: #60c7ea;
+            margin: 30px auto;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #15bc9b;
+        }
+        h1 {
+            margin-bottom: 5px;
+        }
+        .contact {
+            font-size: 14px;
+            color: #16c2b9;
+            margin-bottom: 20px;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background: #058393;
+            margin: 20px 0;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section h2 {
+            border-bottom: 2px solid #359ed6;
+            padding-bottom: 5px;
+            font-size: 18px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .job-title {
+            font-weight: bold;
+        }
+        .date {
+            float: right;
+            color: #57bce4;
+            font-size: 14px;
+        }
+           
+ 

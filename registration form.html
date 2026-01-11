@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title> FORMS</title>
+    <h1 >REGISTRATION FORM</h1>
+    </head>
+    <style>
+        body{
+            background-color: rgb(170, 219, 236);
+            
+            padding-left: 40px;
+        }
+    </style>
+    <body>
+        <forms action="#" method="post">
+            <label for="us">User Name</label><br>
+            <input type="text"
+            id="us"
+            name="uname" required
+            placeholder="User Name"><br><br>
+
+             <label for="ph">Mobile Number</label><br>
+            <input type="tel"
+            id="ph"
+            name="mobile" 
+            placeholder="Mobile Number"
+            pattern="[0-9] {10}"
+            required autocomplete><br><br>
+
+           
+
+             <label for="ph">Mobile Number</label><br>
+            <input type="tel"
+            id="ph"
+            name="mobile" required
+            placeholder="Mobile Number"><br><br>
+
+            <label for="mail">Email</label><br>
+            <input type="email"
+            id="mail"
+            name="Email" required
+            placeholder="E-mail "><br><br>
+
+            
+             <label for="dob">Date of Brith</label><br>
+            <input type="date"
+            id="dob"
+            name="dob" required
+            ><br><br>
+            <label for="sal">Salary</label><br>
+            <input type="number"
+            id="sal"
+            name="salary" required
+            placeholder="Salary"><br><br>
+
+            
+             <P>Select Your Gender</P><br>
+            <input type="radio"
+            id="Male"
+            name="Gender" 
+            <label for="Male">Male</label>
+
+            
+            <input type="radio"
+            id="Female"
+            name="Gender" 
+            <label for="Female">Female</label>
+
+            <p>Select Your Hobbies</p>
+             <input type="checkbox"
+            id="gaming"
+            name="Hobbies" 
+            <label for="gaming">gaming</label>
+
+             <input type="checkbox"
+            id="Reading"
+            name="Hobbies" 
+            <label for="Reading">Reading</label><br><br>
+
+             
+
+             <input type="submit">
+             
+
+            
+            
+            
+
+        </forms>
+    </body>
+</html>
